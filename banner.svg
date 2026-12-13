@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="07:07 – Rise and Prove It. Trapped Between Worlds.">
+<defs><radialGradient id="g" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#12355c"/><stop offset=".55" stop-color="#0a1226"/><stop offset="1" stop-color="#04050b"/></radialGradient></defs>
+<rect width="1200" height="320" rx="14" fill="url(#g)"/>
+<g fill="none" stroke="#6fd0ff"><circle cx="600" cy="160" r="142" stroke-opacity=".22" stroke-width="2"/><circle cx="600" cy="160" r="132" stroke-opacity=".3" stroke-width="7" stroke-dasharray="2 67.1"/></g>
+<g fill="#9fe0ff"><circle cx="150" cy="70" r="2"/><circle cx="260" cy="245" r="1.5"/><circle cx="330" cy="90" r="1"/><circle cx="905" cy="60" r="1.5"/><circle cx="1040" cy="230" r="2"/><circle cx="860" cy="262" r="1"/><circle cx="95" cy="200" r="1"/><circle cx="1105" cy="105" r="1"/></g>
+<g text-anchor="middle" font-family="Georgia,'Times New Roman',serif">
+<text x="600" y="164" font-size="112" fill="#f2f5fb" letter-spacing="6">07:07</text>
+<text x="600" y="219" font-size="34" fill="#7fd6ff" letter-spacing="9">RISE AND PROVE IT</text>
+<text x="600" y="262" font-size="18" fill="#c3cbe0" letter-spacing="7">TRAPPED BETWEEN WORLDS</text></g>
+</svg>
