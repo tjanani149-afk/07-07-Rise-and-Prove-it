@@ -14,7 +14,7 @@
 
 <br>
 
-<img src="assets/book-cover.png" alt="Book cover: three silhouetted friends facing a glowing clock that reads 07:07" width="420">
+
 
 <br>
 
@@ -81,6 +81,6 @@
 
 **© 2026 Jan_teeyou. All rights reserved.**
 
-*Story and authorship: Jan_teeyou · Cover artwork credit: [Cover artist or tool]*
+*Story and authorship: Jan_teeyou · 
 
 </div>
