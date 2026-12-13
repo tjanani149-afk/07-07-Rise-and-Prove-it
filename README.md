@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="07:07 – Rise and Prove It: Trapped Between Worlds" width="100%">
+
 
 # 07:07 – Rise and Prove It
 
